@@ -1,0 +1,14 @@
+/* Typography rules — one place to tune weights. Loaded after styles.css so it wins. */
+:root{--fw-regular:400;--fw-medium:500;--fw-semibold:600}
+body{font-family:var(--font-sans);font-weight:var(--fw-regular)}
+/* Headings: Manrope Medium, with the italic accent word in Cormorant Garamond Medium Italic */
+.nq-site h1,.nq-site h2,.nq-site h3,.nq-site .hero-title>span,.nq-site .problem-line{font-family:var(--font-sans);font-weight:var(--fw-medium)}
+.nq-site h1 em,.nq-site h2 em,.nq-site h3 em,.nq-site .hero-title em,.nq-site .problem-line em{font-family:var(--font-serif);font-style:italic;font-weight:500}
+/* Nav + labels: medium */
+.desktop-nav a,.mobile-nav a,.site-footer nav a,.eyebrow-pill,.case-study__meta,.metric>span{font-weight:var(--fw-medium)}
+/* UI text: semibold */
+.button-book,.button-outline,.final-call__button,.mobile-nav__cta,.tag,.result-pill,.brand-card b,.service-item__body strong,.ui-card b,.metric small,.hero-gallery__label,.footer-brand b{font-weight:var(--fw-semibold)}
+/* Tracking tuned to the Figma widths (headings were rendering too tight) */
+.section-heading h2,.one-team__content h2,.myth-card h3{letter-spacing:-.04em}
+.section-heading h2 em,.one-team__content h2 em,.myth-card h3 em{letter-spacing:-.01em}
+.final-call h2{letter-spacing:-.05em}
